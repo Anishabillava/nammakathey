@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ನಮ್ಮ ಕಥೆ</string>
+    <string name="home_title">ನಮ್ಮ ಕಥೆಗೆ ಸ್ವಾಗತ!</string>
+    <string name="stories_button">ಜಿಲ್ಲಾ ವೀರರ ಕಥೆಗಳು</string>
+    <string name="quiz_button">ವೀರರ ರಸಪ್ರಶ್ನೆ</string>
+    <string name="badges_button">ಪರಂಪರೆಯ ಬ್ಯಾಡ್ಜ್‌ಗಳು</string>
+    <string name="read_aloud">ಓದಿ ಕೇಳಿ</string>
+    <string name="stop_reading">ಓದುವುದನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string name="language_toggle">Switch to English</string>
+    <string name="quiz_question_1">ಕಿತ್ತೂರಿನ ರಾಣಿ ಯಾರು?</string>
+    <string name="quiz_option_1_a">ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ</string>
+    <string name="quiz_option_1_b">ಒನಕೆ ಓಬವ್ವ</string>
+    <string name="quiz_option_1_c">ಕೆಳದಿ ಚೆನ್ನಮ್ಮ</string>
+    <string name="quiz_correct">ಸರಿ!</string>
+    <string name="quiz_wrong">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ!</string>
+    <string name="badge_earned">ಬ್ಯಾಡ್ಜ್ ಗಳಿಸಲಾಗಿದೆ!</string>
+</resources>

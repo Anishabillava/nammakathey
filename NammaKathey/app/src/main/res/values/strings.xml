@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Namma Kathey</string>
+    <string name="home_title">Welcome to Namma Kathey!</string>
+    <string name="stories_button">District Hero Stories</string>
+    <string name="quiz_button">Hero Quiz</string>
+    <string name="badges_button">Heritage Badges</string>
+    <string name="read_aloud">Read Aloud</string>
+    <string name="stop_reading">Stop Reading</string>
+    <string name="language_toggle">Switch to Kannada</string>
+    <string name="quiz_question_1">Who was the queen of Kittur?</string>
+    <string name="quiz_option_1_a">Kittur Rani Chennamma</string>
+    <string name="quiz_option_1_b">Onake Obavva</string>
+    <string name="quiz_option_1_c">Keladi Chennamma</string>
+    <string name="quiz_correct">Correct!</string>
+    <string name="quiz_wrong">Try again!</string>
+    <string name="badge_earned">Badge Earned!</string>
+</resources>
